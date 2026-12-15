@@ -1,5 +1,3 @@
-"""Application settings loaded from environment variables."""
-
 from functools import lru_cache
 from typing import List
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -45,7 +43,7 @@ class Settings(BaseSettings):
 
     @property
     def cors_origin_list(self) -> List[str]:
-        return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]
+        return [origin.strip().rstrip("/") for origin in self.cors_origins.split(",") if origin.strip()]
 
     def validate_production_security(self) -> None:
         """Fail fast if production is started with insecure defaults."""
