@@ -1,0 +1,104 @@
+/* ==========================================================================
+   LIQUID AMETHYST DESIGN TOKENS
+   Light Mode (default): Pearl-lavender & metallic-lilac
+   Dark Mode: Rich, luminous, atmospheric violet-purple
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Core Surfaces */
+  --bg-primary: #F2EAF9;
+  --bg-secondary: #E9DDF3;
+  --bg-card: #F8F3FC;
+  --bg-elevated: #FFFFFF;
+  --bg-glass: rgba(248, 243, 252, 0.86);
+  --bg-gradient-hero: radial-gradient(ellipse 62% 72% at 78% 42%, rgba(185, 147, 217, 0.30), transparent 68%),
+    radial-gradient(ellipse 45% 55% at 15% 85%, rgba(231, 196, 154, 0.18), transparent 60%),
+    linear-gradient(180deg, #F2EAF9 0%, #ECE1F6 100%);
+  --bg-gradient-page: linear-gradient(180deg, #F2EAF9 0%, #EDE2F7 100%);
+
+  /* Brand & Accents */
+  --accent-primary: #8C5AB8;
+  --accent-primary-hover: #7644A3;
+  --accent-metallic: #B993D9;
+  --accent-soft: rgba(150, 102, 190, 0.12);
+  --accent-pearl: #E9DCEB;
+  --accent-champagne: #E7C49A;
+  --accent-glow: rgba(150, 102, 190, 0.18);
+
+  /* Typography */
+  --text-primary: #2B1B3A;
+  --text-secondary: #685975;
+  --text-muted: #847591;
+  --text-on-accent: #FFFFFF;
+
+  /* Hairline Borders & Restrained Shadows */
+  --border-subtle: rgba(120, 82, 158, 0.16);
+  --border-strong: rgba(120, 82, 158, 0.32);
+  --shadow-soft: 0 1px 2px rgba(48, 32, 63, 0.04), 0 4px 16px -4px rgba(48, 32, 63, 0.07);
+  --shadow-elevated: 0 2px 4px rgba(48, 32, 63, 0.05), 0 12px 28px -8px rgba(48, 32, 63, 0.11);
+  --shadow-glow: 0 1px 2px rgba(48, 32, 63, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  --surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+  /* Semantic Status */
+  --status-success-bg: rgba(24, 128, 86, 0.11);
+  --status-success-text: #146343;
+  --status-warning-bg: rgba(180, 118, 12, 0.13);
+  --status-warning-text: #7C4A08;
+  --status-danger-bg: rgba(200, 48, 76, 0.11);
+  --status-danger-text: #991B33;
+  --status-info-bg: rgba(140, 90, 184, 0.13);
+  --status-info-text: #633891;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core Surfaces — Luminous Atmospheric Violet-Purple */
+  --bg-primary: #39234F;
+  --bg-secondary: #493060;
+  --bg-card: rgba(88, 59, 114, 0.72);
+  --bg-elevated: #5F417A;
+  --bg-glass: rgba(74, 48, 99, 0.78);
+  --bg-gradient-hero: radial-gradient(ellipse 65% 75% at 76% 36%, rgba(240, 165, 255, 0.26), transparent 64%),
+    radial-gradient(ellipse 50% 60% at 16% 82%, rgba(199, 141, 255, 0.20), transparent 58%),
+    linear-gradient(160deg, #39234F 0%, #4A3063 52%, #573A73 100%);
+  --bg-gradient-page: radial-gradient(ellipse 75% 45% at 85% 8%, rgba(199, 141, 255, 0.18), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 12% 88%, rgba(240, 165, 255, 0.14), transparent 55%),
+    linear-gradient(180deg, #39234F 0%, #462D5E 50%, #3E2656 100%);
+
+  /* Brand & Accents */
+  --accent-primary: #C78DFF;
+  --accent-primary-hover: #D6B5F5;
+  --accent-metallic: #D6B5F5;
+  --accent-soft: rgba(199, 141, 255, 0.18);
+  --accent-pearl: #71518D;
+  --accent-champagne: #F0A5FF;
+  --accent-glow: rgba(240, 165, 255, 0.34);
+
+  /* Typography */
+  --text-primary: #FFF8FF;
+  --text-secondary: #E4D2F0;
+  --text-muted: #C6AFD8;
+  --text-on-accent: #27133A;
+
+  /* Luminous Fine Borders & Atmospheric Shadows */
+  --border-subtle: rgba(214, 181, 245, 0.26);
+  --border-strong: rgba(240, 165, 255, 0.48);
+  --shadow-soft: 0 2px 6px rgba(22, 9, 36, 0.34), 0 8px 24px -6px rgba(22, 9, 36, 0.44);
+  --shadow-elevated: 0 4px 10px rgba(20, 8, 34, 0.38), 0 18px 40px -10px rgba(20, 8, 34, 0.56);
+  --shadow-glow: 0 2px 12px rgba(199, 141, 255, 0.32), inset 0 1px 0 rgba(255, 248, 255, 0.34);
+  --surface-sheen: inset 0 1px 0 rgba(255, 248, 255, 0.14);
+
+  /* Semantic Status */
+  --status-success-bg: rgba(74, 222, 128, 0.18);
+  --status-success-text: #A7F3D0;
+  --status-warning-bg: rgba(251, 191, 36, 0.20);
+  --status-warning-text: #FDE68A;
+  --status-danger-bg: rgba(251, 113, 133, 0.22);
+  --status-danger-text: #FECDD3;
+  --status-info-bg: rgba(240, 165, 255, 0.20);
+  --status-info-text: #F5D0FE;
+}

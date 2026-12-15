@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="amethystGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C78DFF" />
+      <stop offset="50%" stop-color="#9666BE" />
+      <stop offset="100%" stop-color="#624477" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#amethystGrad)" />
+  <path d="M16 44V22L32 14L48 22V44" stroke="#FFF8FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24 44V30H40V44" stroke="#E7C49A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="32" cy="22" r="3" fill="#FFF8FF" />
+</svg>
